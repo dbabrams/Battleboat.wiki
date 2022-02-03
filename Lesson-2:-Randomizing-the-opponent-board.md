@@ -1,1 +1,1 @@
-[Click here to access the second video](https://mediaspace.illinois.edu/media/t/1_hhl69swh)
+[Walkthrough of the second file](https://mediaspace.illinois.edu/media/t/1_hhl69swh)
