@@ -1,3 +1,5 @@
 [Walkthrough of the first code](https://mediaspace.illinois.edu/media/t/1_4ygiytj2)
 
+`<iframe id="kmsembed-1_4ygiytj2" width="640" height="394" src="https://mediaspace.illinois.edu/embed/secure/iframe/entryId/1_4ygiytj2/uiConfId/26883701" class="kmsembed" allowfullscreen webkitallowfullscreen mozAllowFullScreen allow="autoplay *; fullscreen *; encrypted-media *" referrerPolicy="no-referrer-when-downgrade" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player"></iframe>`
+
 [Access the code here](https://github.com/dbabrams/Battleboat/blob/main/Session%201.%201D%20Battleship.ipynb)
